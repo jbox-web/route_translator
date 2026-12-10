@@ -146,7 +146,7 @@ module RouteTranslator
       # untouched: empty strings, optional groups "(...)", globs "*rest" and
       # dynamic params ":id". A static word is looked up in the routes scope
       # and falls back to itself when no translation exists.
-      # rubocop:disable Metrics/CyclomaticComplexity
+      # rubocop:disable-next Metrics/CyclomaticComplexity
       def translate_segment(segment, locale, scope)
         return segment if segment.empty?
 
@@ -166,7 +166,6 @@ module RouteTranslator
 
         (translate_string(str, locale, scope) || segment) + appended_part.to_s
       end
-      # rubocop:enable Metrics/CyclomaticComplexity
 
 
       TRANSLATABLE_SEGMENT = /^([-_a-zA-Z0-9]+)(\()?/

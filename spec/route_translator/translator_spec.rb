@@ -199,13 +199,12 @@ RSpec.describe RouteTranslator::Translator do
     let(:route)        { RouteTranslator::Route.new(route_set, '/foo', nil, {}, {}, mapping) }
 
     # Stubbing the subject's translate_path per-locale is how we drive the nil-skip branch.
-    # rubocop:disable RSpec/SubjectStub
+    # rubocop:disable-next RSpec/SubjectStub
     before do
       allow(translator).to receive(:translate_path).and_call_original
       allow(translator).to receive(:translate_path).with('/foo', :es, anything).and_return(nil)
       allow(translator).to receive(:translate_path).with('/foo', :fr, anything).and_return('/foo')
     end
-    # rubocop:enable RSpec/SubjectStub
 
     it 'skips locales whose translated path is nil' do
       yielded = []
