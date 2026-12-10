@@ -26,11 +26,11 @@ Run against a specific Rails version (the CI matrix) via the Appraisal gemfiles 
 
 ```sh
 BUNDLE_GEMFILE=gemfiles/rails_8.1.gemfile bin/rspec
-BUNDLE_GEMFILE=gemfiles/rails_7.2.gemfile bin/rspec
+BUNDLE_GEMFILE=gemfiles/rails_8.1.gemfile bin/rspec
 bin/appraisal install                       # regenerate gemfiles/*.gemfile after editing Appraisals
 ```
 
-Supported versions come from `Appraisals` (Rails 7.2 / 8.0 / 8.1) and the CI matrix
+Supported versions come from `Appraisals` (Rails 8.1) and the CI matrix
 in `.github/workflows/ci.yml` (Ruby 3.2–4.0). Coverage is written to `coverage/`
 (SimpleCov, HTML + JSON) on every `bin/rspec` run.
 

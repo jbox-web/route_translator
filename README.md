@@ -8,7 +8,7 @@ RouteTranslator is a gem to allow you to manage the translations of your Rails a
 
 It started as a rewrite of the awesome [route_translator](https://github.com/enriclluelles/route_translator) plugin by Geremia Taglialatela to [keep support of Rails engines](https://github.com/enriclluelles/route_translator/issues/178).
 
-It requires Rails 7.0+ and Ruby 3.2+ (tested against Rails 7.2, 8.0 and 8.1).
+It requires Rails 7.0+ and Ruby 3.2+ (tested against Rails 8.1).
 
 ## Installation
 
