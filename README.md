@@ -338,6 +338,12 @@ end
 ```
 
 
+### Ractors
+
+The translators are registered while the routes are drawn, in a Hash that only the main Ractor can
+read. `RouteTranslator.make_shareable!` freezes it so that every Ractor can read it (Ruby >= 4.0); no
+translator can be added afterwards. Rails calls it for you from `Rails.application.ractorize!`.
+
 ## Development
 
 The specs embeds a dummy application with some [real life example](/spec/dummy/config/routes.rb).

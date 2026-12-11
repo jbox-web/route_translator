@@ -24,5 +24,11 @@ module RouteTranslator
       ActionDispatch::Routing::Mapper.prepend(mapper_patch.constantize)
     end
 
+
+    # Run by Rails::Application#ractorize!, once the routes are drawn
+    ActiveSupport.on_load(:before_ractorize) do
+      RouteTranslator.make_shareable!
+    end
+
   end
 end

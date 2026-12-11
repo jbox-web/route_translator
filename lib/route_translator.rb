@@ -28,6 +28,13 @@ module RouteTranslator
   end
 
 
+  # Freezes the translators so that every Ractor can read them: none can be
+  # added afterwards. JRuby and TruffleRuby have no Ractor.
+  def self.make_shareable!
+    Ractor.make_shareable(@translators) if defined?(Ractor)
+  end
+
+
   def self.rails_81?
     Gem::Version.new(Rails::VERSION::STRING) >= Gem::Version.new('8.1.0.rc1')
   end
