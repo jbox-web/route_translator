@@ -31,7 +31,7 @@ bin/appraisal install                       # regenerate gemfiles/*.gemfile afte
 ```
 
 Supported versions come from `Appraisals` (Rails 8.1) and the CI matrix
-in `.github/workflows/ci.yml` (Ruby 3.2–4.0). Coverage is written to `coverage/`
+in `.github/workflows/ci.yml` (Ruby 3.2–4.1). Coverage is written to `coverage/`
 (SimpleCov, HTML + JSON) on every `bin/rspec` run.
 
 ## Architecture
