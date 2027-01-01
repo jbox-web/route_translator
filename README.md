@@ -342,7 +342,9 @@ end
 
 The translators are registered while the routes are drawn, in a Hash that only the main Ractor can
 read. `RouteTranslator.make_shareable!` freezes it so that every Ractor can read it (Ruby >= 4.0); no
-translator can be added afterwards. Rails calls it for you from `Rails.application.ractorize!`.
+translator can be added afterwards. Call it once the routes are drawn. Rails will do it for you from
+`Rails.application.ractorize!`, which no released version provides yet: it is experimental and only
+exists on the Rails main branch.
 
 ## Development
 
