@@ -26,7 +26,6 @@ Run against a specific Rails version (the CI matrix) via the Appraisal gemfiles 
 
 ```sh
 BUNDLE_GEMFILE=gemfiles/rails_8.1.gemfile bin/rspec
-BUNDLE_GEMFILE=gemfiles/rails_8.1.gemfile bin/rspec
 bin/appraisal install                       # regenerate gemfiles/*.gemfile after editing Appraisals
 ```
 
